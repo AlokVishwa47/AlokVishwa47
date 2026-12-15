@@ -1,6 +1,14 @@
-[![Alok Vishwakarma · AMV Company · Storefronts, ERP systems and retail automation](banner.svg)](https://amvcomp.com/)
+[![Alok Vishwakarma · AMV Company · Custom software, web development and automation](banner.svg)](https://amvcomp.com/)
 
-I build software for retailers and education suppliers in Gorakhpur, India. My work covers the storefront customers see and the inventory, approvals and settlement tools behind it.
+I’m Alok Vishwakarma, founder of [AMV Company](https://amvcomp.com/). Based in India, I work with clients worldwide across all industries to build custom software, websites and automation around the way their teams work.
+
+### What I can build for you
+
+- **Custom software** — Web applications, ERP and CRM systems, internal tools and reporting dashboards.
+- **Website development** — Business websites, online stores and self-service portals for customers and partners.
+- **Automation and integrations** — AI assistants, document processing and API integrations that connect the tools you already use.
+
+Have a project in a different industry from the examples below? I’m open to new builds, improvements to existing systems and long-term remote collaboration.
 
 **[Discuss a project](https://amvcomp.com/)**  ·  [Try five interactive demos](https://alokvishwa47.github.io/AMV-Workflow-Lab/)  ·  [Email me](mailto:Alok47@hotmail.com)
 
@@ -32,4 +40,4 @@ These examples use fictional records. Payments are simulated and the invoice tab
 
 [Follow an order through approvals](https://github.com/AlokVishwa47/SQL-Cinema-Analytics-Case-Study/tree/main/erp-labs/operations) or [inspect the settlement dashboard](https://github.com/AlokVishwa47/SQL-Cinema-Analytics-Case-Study/tree/main/erp-labs/settlement-dashboard) for returns and overdue balances.
 
-**Available for remote projects.** [Tell me about one process your team handles manually.](https://amvcomp.com/)
+**Have a project in mind?** [Tell me what you want to build or automate.](https://amvcomp.com/)
