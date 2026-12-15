@@ -1,6 +1,6 @@
 [![Alok Vishwakarma · AMV Company · Custom software, web development and automation](banner.svg)](https://amvcomp.com/)
 
-I’m Alok Vishwakarma, founder of [AMV Company](https://amvcomp.com/). Based in India, I work with clients worldwide across all industries to build custom software, websites and automation around the way their teams work.
+I’m Alok Vishwakarma, founder of [AMV Company](https://amvcomp.com/). Based in India, I’m available for remote projects worldwide, in any industry. I build custom software, websites and automation around the way your team works.
 
 ### What I can build for you
 
