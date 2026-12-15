@@ -12,7 +12,7 @@ I’m Alok Vishwakarma, founder of [AMV Company](https://amvcomp.com/). Based in
 
 Have a project in a different industry from the examples below? I’m open to new builds, improvements to existing systems and long-term remote collaboration.
 
-**[Discuss a project](https://amvcomp.com/)**  ·  [Try eight interactive demos](https://alokvishwa47.github.io/AMV-Workflow-Lab/)  ·  [Email me](mailto:Alok47@hotmail.com)
+**[Discuss a project](https://amvcomp.com/)**  ·  [Try eight interactive demos](https://alokvishwa47.github.io/AMV-Workflow-Lab/)  ·  [LinkedIn](https://www.linkedin.com/in/alokvishwa47/)  ·  [Email me](mailto:Alok47@hotmail.com)
 
 ### AI and automation you can try
 
