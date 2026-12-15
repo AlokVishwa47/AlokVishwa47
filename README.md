@@ -6,11 +6,15 @@ I build software for retailers and education suppliers in Gorakhpur, India. My w
 
 ## S Kumar Enterprises  ·  Live storefront
 
+[![Three firms on the S Kumar Enterprises homepage](storefront.svg)](https://skumarenterprises.in/)
+
 Three businesses share a warehouse, but their customers need different things. A parent can find a school book supplier while an administrator can request a smart panel quote. Each firm has its own contact route.
 
 [Explore the storefront](https://skumarenterprises.in/) · [View smart panels](https://skumarenterprises.in/smart-panels-gorakhpur) · [Read the case study](https://github.com/AlokVishwa47/SQL-Cinema-Analytics-Case-Study#readme)
 
 ## Business workflow lab  ·  Interactive demos
+
+[![Interactive inventory transfer](workflows.svg)](https://alokvishwa47.github.io/AMV-Workflow-Lab/)
 
 [Open the lab](https://alokvishwa47.github.io/AMV-Workflow-Lab/) and change the transfer quantity from 10 to 51. The warehouse has 50 copies, so the transfer stops before the outlet receives stock. Try changing an invoice total or calculating an overnight shift next.
 
